@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Predict Thyroid</title>
+</head>
+
+<body>
+
+<h2>Enter Patient Details</h2>
+
+<form action="/predict" method="post">
+
+Age:
+<input type="text" name="age" required><br><br>
+
+TSH:
+<input type="text" name="tsh" required><br><br>
+
+T3:
+<input type="text" name="t3" required><br><br>
+
+TT4:
+<input type="text" name="tt4" required><br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h3>Prediction : {{ prediction }}</h3>
+
+</body>
+</html>
